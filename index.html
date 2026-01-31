@@ -2,70 +2,89 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Vertical Blue Palette</title>
+<title>pH Scale Color Palette</title>
+
 <style>
-    body{
-        margin:0;
-        display:flex;
-        justify-content:center;
-        align-items:center;
-        height:100vh;
-        background:#597795;
-        font-family: Arial, sans-serif;
-    }
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+}
 
-    .palette{
-        width:120px;
-        height:500px;
-        border-radius:10px;
-        overflow:hidden;
-        box-shadow:0 0 10px rgba(0,0,0,0.2);
-    }
+.container{
+    width: 600px;
+    margin: 30px auto;
+}
 
-    .color{
-        height:30px;
-        width: 500px;
-    }
+h2{
+    background:#e6e6e6;
+    padding:10px;
+}
 
-    /* Light to Dark Blue */
-    .c1{background:#E3F2FD;}
-    .c2{background:#BBDEFB;}
-    .c3{background:#90CAF9;}
-    .c4{background:#64B5F6;}
-    .c5{background:#42A5F5;}
-    .c6{background:#2196F3;}
-    .c7{background:#1E88E5;}
-    .c8{background:#1976D2;}
+.scale{
+    width:100%;
+}
 
-    /* Middle Yellow */
-    .yellow{background:#FACC15;}
+.bar{
+    height:35px;
+    color:white;
+    padding-left:10px;
+    display:flex;
+    align-items:center;
+    font-size:14px;
+}
 
-    /* Darker Blues */
-    .c9{background:#1565C0;}
-    .c10{background:#0D47A1;}
-    .c11{background:#0B3C91;}
-    .c12{background:#08306B;}
-    .c13{background:#06245A;}
-    .c14{background:#041B46;}
-    .c15{background:#02122F;}
-    .c16{background:#010A1F;}
+/* Alkaline (Blue shades) */
+.ph14{ background:#0b5ed7; }
+.ph13{ background:#0d6efd; }
+.ph12{ background:#1e7fe5; }
+.ph11{ background:#339af0; }
+.ph10{ background:#4dabf7; }
+.ph9 { background:#74c0fc; }
+.ph8 { background:#a5d8ff; }
+
+/* Neutral */
+.ph7{
+    background:#2ecc71;
+    font-weight:bold;
+}
+
+/* Acidic (Pink shades) */
+.ph6 { background:#ffb3c6; color:#000; }
+.ph5 { background:#ff8fab; }
+.ph4 { background:#ff6f91; }
+.ph3 { background:#ff4d6d; }
+.ph2 { background:#ff2e63; }
+.ph1 { background:#e91e63; }
+.ph0 { background:#c2185b; }
+
 </style>
 </head>
+
 <body>
 
-<div class="palette">
-    <div class="color c1"></div>
-    <div class="color c2"></div>
-    <div class="color c3"></div>
-    <div class="color c4"></div>
-    <div class="color c5"></div>
-    <div class="color c6"></div>
-    <div class="color c7"></div>
-    <div class="color c8"></div>
+<div class="container">
+    <h2>pH Scale</h2>
 
-    <div class="color yellow"></div>
+    <div class="scale">
+        <div class="bar ph14">14.0 VERY ALKALINE</div>
+        <div class="bar ph13">13.0</div>
+        <div class="bar ph12">12.0</div>
+        <div class="bar ph11">11.0</div>
+        <div class="bar ph10">10.0</div>
+        <div class="bar ph9">9.0</div>
+        <div class="bar ph8">8.0</div>
 
-    <div class="color c9">
-        
-    </body>
+        <div class="bar ph7">7.0 NEUTRAL</div>
 
+        <div class="bar ph6">6.0</div>
+        <div class="bar ph5">5.0</div>
+        <div class="bar ph4">4.0</div>
+        <div class="bar ph3">3.0</div>
+        <div class="bar ph2">2.0</div>
+        <div class="bar ph1">1.0</div>
+        <div class="bar ph0">0.0 VERY ACID</div>
+    </div>
+</div>
+
+</body>
+</html>
